@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+_mcp_*
+mcp_tools.json
+_mcp_call_result.json
+_mcp_raw.txt
+_mcp_result.txt
+_mcp_tools_list.txt
